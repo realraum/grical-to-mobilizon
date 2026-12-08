@@ -25,7 +25,7 @@ importers:
         version: 3.7.1
       jsdom:
         specifier: ^24.1.3
-        version: 24.1.3
+        version: 24.1.3(supports-color@5.5.0)
       luxon:
         specifier: ^3.7.2
         version: 3.7.2
@@ -34,7 +34,7 @@ importers:
         version: 0.3.0
       node-libcurl:
         specifier: ^3.0.0
-        version: 3.0.0(encoding@0.1.13)
+        version: 3.0.0(encoding@0.1.13)(supports-color@5.5.0)
       showdown:
         specifier: ^2.1.0
         version: 2.1.0
@@ -399,7 +399,7 @@ packages:
       graphql: 14 - 16
 
   graphql-tag@https://codeload.github.com/mkg20001/graphql-esm/tar.gz/5491247ea4c51259f964ebb53e1ff392371f1c89:
-    resolution: {tarball: https://codeload.github.com/mkg20001/graphql-esm/tar.gz/5491247ea4c51259f964ebb53e1ff392371f1c89}
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/mkg20001/graphql-esm/tar.gz/5491247ea4c51259f964ebb53e1ff392371f1c89}
     version: 2.12.6
     engines: {node: '>=10'}
     peerDependencies:
@@ -950,8 +950,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.18.3:
-    resolution: {integrity: sha512-PEIGCY5tSlUt50cqyMXfCzX+oOPqN0vuGqWzbcJ2xvnkzkq46oOpz7dQaTDBdfICb4N14+GARUDw2XV2N4tvzg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1032,10 +1032,10 @@ snapshots:
     dependencies:
       graphql: 16.11.0
 
-  '@mapbox/node-pre-gyp@1.0.10(encoding@0.1.13)':
+  '@mapbox/node-pre-gyp@1.0.10(encoding@0.1.13)(supports-color@5.5.0)':
     dependencies:
       detect-libc: 2.1.1
-      https-proxy-agent: 5.0.1
+      https-proxy-agent: 5.0.1(supports-color@5.5.0)
       make-dir: 3.1.0
       node-fetch: 2.7.0(encoding@0.1.13)
       nopt: 5.0.0
@@ -1061,7 +1061,7 @@ snapshots:
 
   abbrev@1.1.1: {}
 
-  agent-base@6.0.2:
+  agent-base@6.0.2(supports-color@5.5.0):
     dependencies:
       debug: 4.4.3(supports-color@5.5.0)
     transitivePeerDependencies:
@@ -1406,29 +1406,29 @@ snapshots:
 
   http-cache-semantics@4.2.0: {}
 
-  http-proxy-agent@5.0.0:
+  http-proxy-agent@5.0.0(supports-color@5.5.0):
     dependencies:
       '@tootallnate/once': 2.0.0
-      agent-base: 6.0.2
+      agent-base: 6.0.2(supports-color@5.5.0)
       debug: 4.4.3(supports-color@5.5.0)
     transitivePeerDependencies:
       - supports-color
 
-  http-proxy-agent@7.0.2:
+  http-proxy-agent@7.0.2(supports-color@5.5.0):
     dependencies:
       agent-base: 7.1.4
       debug: 4.4.3(supports-color@5.5.0)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@5.0.1:
+  https-proxy-agent@5.0.1(supports-color@5.5.0):
     dependencies:
-      agent-base: 6.0.2
+      agent-base: 6.0.2(supports-color@5.5.0)
       debug: 4.4.3(supports-color@5.5.0)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@7.0.6:
+  https-proxy-agent@7.0.6(supports-color@5.5.0):
     dependencies:
       agent-base: 7.1.4
       debug: 4.4.3(supports-color@5.5.0)
@@ -1497,15 +1497,15 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  jsdom@24.1.3:
+  jsdom@24.1.3(supports-color@5.5.0):
     dependencies:
       cssstyle: 4.6.0
       data-urls: 5.0.0
       decimal.js: 10.6.0
       form-data: 4.0.4
       html-encoding-sniffer: 4.0.0
-      http-proxy-agent: 7.0.2
-      https-proxy-agent: 7.0.6
+      http-proxy-agent: 7.0.2(supports-color@5.5.0)
+      https-proxy-agent: 7.0.6(supports-color@5.5.0)
       is-potential-custom-element-name: 1.0.1
       nwsapi: 2.2.22
       parse5: 7.3.0
@@ -1518,7 +1518,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.18.3
+      ws: 8.23.1
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -1543,13 +1543,13 @@ snapshots:
     dependencies:
       semver: 6.3.1
 
-  make-fetch-happen@10.2.1:
+  make-fetch-happen@10.2.1(supports-color@5.5.0):
     dependencies:
       agentkeepalive: 4.6.0
       cacache: 16.1.3
       http-cache-semantics: 4.2.0
-      http-proxy-agent: 5.0.0
-      https-proxy-agent: 5.0.1
+      http-proxy-agent: 5.0.0(supports-color@5.5.0)
+      https-proxy-agent: 5.0.1(supports-color@5.5.0)
       is-lambda: 1.0.1
       lru-cache: 7.18.3
       minipass: 3.3.6
@@ -1559,7 +1559,7 @@ snapshots:
       minipass-pipeline: 1.2.4
       negotiator: 0.6.4
       promise-retry: 2.0.1
-      socks-proxy-agent: 7.0.0
+      socks-proxy-agent: 7.0.0(supports-color@5.5.0)
       ssri: 9.0.1
     transitivePeerDependencies:
       - bluebird
@@ -1639,12 +1639,12 @@ snapshots:
     optionalDependencies:
       encoding: 0.1.13
 
-  node-gyp@9.3.0:
+  node-gyp@9.3.0(supports-color@5.5.0):
     dependencies:
       env-paths: 2.2.0
       glob: 7.2.3
       graceful-fs: 4.2.11
-      make-fetch-happen: 10.2.1
+      make-fetch-happen: 10.2.1(supports-color@5.5.0)
       nopt: 6.0.0
       npmlog: 6.0.2
       rimraf: 3.0.2
@@ -1655,12 +1655,12 @@ snapshots:
       - bluebird
       - supports-color
 
-  node-libcurl@3.0.0(encoding@0.1.13):
+  node-libcurl@3.0.0(encoding@0.1.13)(supports-color@5.5.0):
     dependencies:
-      '@mapbox/node-pre-gyp': 1.0.10(encoding@0.1.13)
+      '@mapbox/node-pre-gyp': 1.0.10(encoding@0.1.13)(supports-color@5.5.0)
       env-paths: 2.2.0
       nan: 2.17.0
-      node-gyp: 9.3.0
+      node-gyp: 9.3.0(supports-color@5.5.0)
       npmlog: 6.0.2
       rimraf: 3.0.2
       tslib: 2.4.0
@@ -1818,9 +1818,9 @@ snapshots:
 
   smart-buffer@4.2.0: {}
 
-  socks-proxy-agent@7.0.0:
+  socks-proxy-agent@7.0.0(supports-color@5.5.0):
     dependencies:
-      agent-base: 6.0.2
+      agent-base: 6.0.2(supports-color@5.5.0)
       debug: 4.4.3(supports-color@5.5.0)
       socks: 2.8.7
     transitivePeerDependencies:
@@ -1946,7 +1946,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.18.3: {}
+  ws@8.23.1: {}
 
   xml-name-validator@5.0.0: {}
 
